@@ -15,6 +15,8 @@ master batch. A built-in dashboard at `http://localhost:8080/` shows every run l
 |---|---|
 | ![Dark mode, run in progress](docs/screenshots/dashboard-running-dark.png) | ![Finished run with history](docs/screenshots/dashboard-complete.png) |
 
+See all 5 screenshots on one page: [docs/screenshots.md](docs/screenshots.md).
+
 ## Run it
 
 Needs Java 21+ and Docker (or any PostgreSQL).
